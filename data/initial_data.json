@@ -1,0 +1,709 @@
+{
+ "accessed": "2026-12-14",
+ "sources": [
+  {
+   "key": "unesco",
+   "title": "Fort and Shalamar Gardens in Lahore",
+   "publisher": "UNESCO World Heritage Centre",
+   "url": "https://whc.unesco.org/en/list/171%2F"
+  },
+  {
+   "key": "akdn",
+   "title": "Walled City of Lahore conservation",
+   "publisher": "Aga Khan Development Network",
+   "url": "https://the.akdn/en/where-we-work/south-asia/pakistan/walled-city-of-lahore-conservation-pakistan"
+  },
+  {
+   "key": "auqaf",
+   "title": "Wazir Khan Mosque",
+   "publisher": "Auqaf Department, Government of the Punjab",
+   "url": "https://auqaf.punjab.gov.pk/wazir-khan"
+  },
+  {
+   "key": "museum",
+   "title": "History of Lahore Museum",
+   "publisher": "Lahore Museum, Government of the Punjab",
+   "url": "https://lahoremuseum.punjab.gov.pk/node/21"
+  },
+  {
+   "key": "wmf",
+   "title": "Jahangir's Tomb",
+   "publisher": "World Monuments Fund",
+   "url": "https://www.wmf.org/node/17748"
+  },
+  {
+   "key": "dawn_chau",
+   "title": "AROUND TOWN: Remains of another day",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/885337"
+  },
+  {
+   "key": "dawn_part",
+   "title": "Murder, rape and shattered families: 1947 Partition Archive effort underway",
+   "publisher": "Dawn (Associated Press story, 13 March 2015)",
+   "url": "https://dawn.com/news/1169309"
+  },
+  {
+   "key": "tribune",
+   "title": "The last voices of 1947 (Asif Mehmood, 16 August 2026)",
+   "publisher": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2624161/the-last-voices-of-1947"
+  },
+  {
+   "key": "cap",
+   "title": "Untold stories of Pakistan's Independence",
+   "publisher": "The Citizens Archive of Pakistan, on Google Arts & Culture",
+   "url": "https://artsandculture.google.com/story/2AURIClv42WwLA"
+  },
+  {
+   "key": "w_time",
+   "title": "Timeline of Lahore",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_Lahore"
+  },
+  {
+   "key": "w_fort",
+   "title": "Lahore Fort",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lahore_Fort"
+  },
+  {
+   "key": "w_badshahi",
+   "title": "Badshahi Mosque",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Badshahi_Mosque"
+  },
+  {
+   "key": "w_shalimar",
+   "title": "Shalamar Gardens, Lahore",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Shalamar_Gardens,_Lahore"
+  },
+  {
+   "key": "w_wazir",
+   "title": "Wazir Khan Mosque",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wazir_Khan_Mosque"
+  },
+  {
+   "key": "w_delhi",
+   "title": "Delhi Gate, Lahore",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Delhi_Gate,_Lahore"
+  },
+  {
+   "key": "w_hammam",
+   "title": "Shahi Hammam",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Shahi_Hammam"
+  },
+  {
+   "key": "w_maryam",
+   "title": "Begum Shahi Mosque",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Begum_Shahi_Mosque"
+  },
+  {
+   "key": "w_museum",
+   "title": "Lahore Museum",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lahore_Museum"
+  },
+  {
+   "key": "w_jahangir",
+   "title": "Tomb of Jahangir",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tomb_of_Jahangir"
+  },
+  {
+   "key": "w_asif",
+   "title": "Tomb of Asif Khan",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tomb_of_Asif_Khan"
+  },
+  {
+   "key": "w_chau",
+   "title": "Chauburji",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chauburji"
+  },
+  {
+   "key": "w_minar",
+   "title": "Minar-e-Pakistan",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Minar-e-Pakistan"
+  }
+ ],
+ "periods": [
+  {
+   "name": "Early Lahore",
+   "date_range": "Before 1524",
+   "sort_order": 1
+  },
+  {
+   "name": "Mughal Period",
+   "date_range": "1524 to the mid-18th century",
+   "sort_order": 2
+  },
+  {
+   "name": "Sikh Period",
+   "date_range": "1765 to 1849",
+   "sort_order": 3
+  },
+  {
+   "name": "British Colonial Period",
+   "date_range": "1849 to 1947",
+   "sort_order": 4
+  },
+  {
+   "name": "Independence and Partition",
+   "date_range": "1940 to 1948",
+   "sort_order": 5
+  },
+  {
+   "name": "Modern Lahore",
+   "date_range": "1948 to today",
+   "sort_order": 6
+  }
+ ],
+ "categories": [
+  "Fortification",
+  "Mosque",
+  "Garden",
+  "Gateway",
+  "Public Building",
+  "Museum",
+  "Tomb",
+  "National Monument",
+  "Partition Memory",
+  "Broadcast Memory"
+ ],
+ "places": [
+  {
+   "name": "Lahore Fort",
+   "category": "Fortification",
+   "period": "Mughal Period",
+   "construction_date": "Present fort begun 1566",
+   "location": "Northern edge of the Walled City",
+   "introduction": "A royal citadel holding 21 surviving monuments, listed by UNESCO as World Heritage.",
+   "background": "Earlier forts stood here; an 11th-century mud fort was destroyed by the Mongols in 1241. Foundations of the present fort were laid in 1566 under Emperor Akbar. Jahangir and Shah Jahan added palaces and pavilions, and Aurangzeb built the Alamgiri Gate in 1674.",
+   "architecture": "Brick walls, white marble, mirror work, frescoes and glazed tile. Highlights include the Sheesh Mahal (1631-32), Naulakha Pavilion (1633) and the long tiled Picture Wall.",
+   "significance": "With Shalamar Gardens it was inscribed on the World Heritage List in 1981 as a testimony to Mughal civilisation.",
+   "facts": "The Picture Wall is about 442 metres long.\nAlamgiri Gate faces the Badshahi Mosque across Hazuri Bagh.",
+   "notes": "",
+   "sources": [
+    [
+     "unesco",
+     "The fort has 21 surviving monuments and was inscribed in 1981."
+    ],
+    [
+     "w_fort",
+     "Foundations laid in 1566; Alamgiri Gate built in 1674."
+    ],
+    [
+     "akdn",
+     "Picture Wall is about 442 m long and 15 m high."
+    ]
+   ]
+  },
+  {
+   "name": "Badshahi Mosque",
+   "category": "Mosque",
+   "period": "Mughal Period",
+   "construction_date": "1671 to 1673/74",
+   "location": "Opposite Lahore Fort, across Hazuri Bagh",
+   "introduction": "Aurangzeb's great congregational mosque and one of Lahore's best-known landmarks.",
+   "background": "Commissioned by Emperor Aurangzeb in 1671 and opened in 1673/74. Sikh forces used the courtyard for stables and the cells as quarters. The British used it as a garrison and returned it to worship in the 1850s. A major restoration ran from 1939 to 1960.",
+   "architecture": "Red sandstone with white marble inlay, three marble domes, eight minarets and a vast courtyard.",
+   "significance": "It was the largest mosque built in the Mughal era.",
+   "facts": "The courtyard can hold about 100,000 worshippers.\nEach of the taller minarets is about 60 metres high.",
+   "notes": "",
+   "sources": [
+    [
+     "w_badshahi",
+     "Commissioned in 1671, opened 1673/74; restored 1939-1960."
+    ],
+    [
+     "w_time",
+     "Listed among major Mughal buildings of 1632-1673."
+    ]
+   ]
+  },
+  {
+   "name": "Shalimar Gardens",
+   "category": "Garden",
+   "period": "Mughal Period",
+   "construction_date": "1641 to 1642",
+   "location": "Baghbanpura, about 7 km from Lahore Fort",
+   "introduction": "A Mughal water garden laid out on three terraces.",
+   "background": "Work began in June 1641 under Shah Jahan and took about seventeen months. Ali Mardan Khan oversaw much of the work, including a canal that brought water to the site.",
+   "architecture": "Three descending terraces with fountains, cascades and pavilions covering about 16 hectares.",
+   "significance": "Inscribed with Lahore Fort as World Heritage in 1981. It was on the List of World Heritage in Danger from 2000 to 2012.",
+   "facts": "Two of the three historic hydraulic works were destroyed in 1999 during road widening.\nThe middle terrace has the most elaborate waterworks.",
+   "notes": "Fountain count: one reference gives 414 fountains, but its terrace figures add up to 410.",
+   "sources": [
+    [
+     "unesco",
+     "16-hectare garden on three terraces; danger listing 2000-2012."
+    ],
+    [
+     "w_shalimar",
+     "Construction began 6 June 1641 and finished in 1642."
+    ]
+   ]
+  },
+  {
+   "name": "Wazir Khan Mosque",
+   "category": "Mosque",
+   "period": "Mughal Period",
+   "construction_date": "Begun 1634/35, completed 1641",
+   "location": "Shahi Guzargah, Walled City, near Delhi Gate",
+   "introduction": "A Walled City mosque celebrated for its tile work and frescoes.",
+   "background": "Commissioned under Shah Jahan by Ilam-ud-din Ansari, known as Wazir Khan, a physician who became governor. Conservation has involved the Punjab government and the Aga Khan Trust for Culture.",
+   "architecture": "Punjabi kashi-kari tile mosaic, rich interior frescoes, five domes and four minarets about 33 metres high.",
+   "significance": "One of the finest examples of Mughal decoration in Lahore. It was added to UNESCO's tentative list in 1993.",
+   "facts": "The courtyard holds the grave of the Sufi saint Miran Badshah.\nThe courtyard is lined with 32 study cells.",
+   "notes": "Start date: sources give 1634 or 1635.",
+   "sources": [
+    [
+     "auqaf",
+     "Commissioned by Wazir Khan; built around the tomb of Miran Badshah."
+    ],
+    [
+     "akdn",
+     "Built 1634-35; northern facade conservation completed 2016."
+    ],
+    [
+     "w_wazir",
+     "Completed 1641; UNESCO tentative list 1993."
+    ]
+   ]
+  },
+  {
+   "name": "Delhi Gate",
+   "category": "Gateway",
+   "period": "Mughal Period",
+   "construction_date": "Mughal (Akbar's era); rebuilt in the 19th century",
+   "location": "Eastern side of the Walled City",
+   "introduction": "An eastern gateway to the Walled City, named because it faced the road to Delhi.",
+   "background": "It was a main entrance in Mughal times. The British damaged the city's walls and gates after 1857 and the gate was rebuilt. It was conserved in the 2010s.",
+   "architecture": "A vaulted brick gateway in its rebuilt British-period form.",
+   "significance": "It is the start of the Shahi Guzargah (Royal Trail), which leads to the Shahi Hammam and Wazir Khan Mosque.",
+   "facts": "Its doors were once closed every evening.\nAfter Partition the gate housed a girls' school.",
+   "notes": "Date: one reference says the gates were built under Akbar 'in the mid-1600s', but Akbar died in 1605, so no exact year is given here.",
+   "sources": [
+    [
+     "w_delhi",
+     "Mughal origin, British-period rebuilding and later restoration."
+    ],
+    [
+     "akdn",
+     "The Shahi Guzargah opens from Delhi Gate."
+    ]
+   ]
+  },
+  {
+   "name": "Shahi Hammam",
+   "category": "Public Building",
+   "period": "Mughal Period",
+   "construction_date": "1634-35",
+   "location": "Just inside Delhi Gate",
+   "introduction": "A 17th-century Mughal public bathhouse.",
+   "background": "Built under Shah Jahan by Wazir Khan. Its income supported the Wazir Khan Mosque. It was conserved between 2013 and 2015 and opened as a museum in 2016.",
+   "architecture": "Dressing area, warm baths and hot baths, lit and ventilated through roof openings, with surviving frescoes and remains of under-floor heating.",
+   "significance": "The conservation received a UNESCO Asia-Pacific Award of Merit in 2016.",
+   "facts": "Excavation exposed drains and the water heating system.\nMen and women used the baths separately.",
+   "notes": "Date: sources give 1634 or 1635.",
+   "sources": [
+    [
+     "akdn",
+     "Built 1634; conservation completed 2015; UNESCO Award of Merit 2016."
+    ],
+    [
+     "w_hammam",
+     "Endowment for Wazir Khan Mosque; layout of the baths."
+    ]
+   ]
+  },
+  {
+   "name": "Masjid Mariyam Zamani",
+   "category": "Mosque",
+   "period": "Mughal Period",
+   "construction_date": "1611 to 1614",
+   "location": "Walled City, near the eastern side of Lahore Fort",
+   "introduction": "Lahore's earliest dated Mughal-era mosque, also called Begum Shahi Mosque.",
+   "background": "Built in Jahangir's reign for his mother, Mariam-uz-Zamani. Under Ranjit Singh it was used as a gunpowder factory. The British returned it to Muslims in 1850.",
+   "architecture": "Brick and plaster, a five-bay prayer chamber with domes, and finely painted frescoes.",
+   "significance": "Its prayer-hall layout anticipates later mosques such as Wazir Khan.",
+   "facts": "It was nicknamed the Gunpowder Mosque.\nTwo of its three original gateways survive.",
+   "notes": "",
+   "sources": [
+    [
+     "w_maryam",
+     "Built 1611-1614; Persian inscription dated 1614."
+    ],
+    [
+     "w_fort",
+     "Foundation laid in 1611."
+    ]
+   ]
+  },
+  {
+   "name": "Lahore Museum",
+   "category": "Museum",
+   "period": "British Colonial Period",
+   "construction_date": "Present building opened 1894",
+   "location": "The Mall (Shahrah-e-Quaid-e-Azam)",
+   "introduction": "Pakistan's largest museum.",
+   "background": "The collection began in the 19th century and moved to the present building in 1894. John Lockwood Kipling served as curator. The collection was divided between Pakistan and India after Partition.",
+   "architecture": "Indo-Saracenic building associated with Bhai Ram Singh and John Lockwood Kipling.",
+   "significance": "It holds Gandharan art, Indus Valley material, coins, and Mughal, Sikh and colonial objects.",
+   "facts": "The famous Fasting Buddha is displayed here.\nSadequain painted a large ceiling mural in the entrance hall.",
+   "notes": "Founding date: the museum's own history traces a collection in Wazir Khan's Baradari from 1855; another reference gives 1865 as the founding year.",
+   "sources": [
+    [
+     "museum",
+     "Collection history and 1894 opening of the new building."
+    ],
+    [
+     "w_museum",
+     "Founding, architects and collections."
+    ]
+   ]
+  },
+  {
+   "name": "Tomb of Jahangir",
+   "category": "Tomb",
+   "period": "Mughal Period",
+   "construction_date": "Completed 1637",
+   "location": "Shahdara, across the River Ravi",
+   "introduction": "The mausoleum of Emperor Jahangir, who died in 1627.",
+   "background": "Built under his son Shah Jahan. The complex suffered damage and removal of materials during the Sikh period.",
+   "architecture": "A single-storey red sandstone tomb with marble inlay, four corner minarets about 30 metres high, set in a four-part Persian-style garden.",
+   "significance": "One of the most important Mughal monuments in Lahore; highlighted by the 2022 World Monuments Watch.",
+   "facts": "There is no central dome.\nA major flood affected the site in 1988.",
+   "notes": "Stories that a dome or upper floor was removed are not supported by evidence, according to the reference used.",
+   "sources": [
+    [
+     "wmf",
+     "Jahangir died 1627; tomb completed 1637; 2022 World Monuments Watch."
+    ],
+    [
+     "w_jahangir",
+     "Minarets, garden and Sikh-era damage."
+    ]
+   ]
+  },
+  {
+   "name": "Tomb of Asif Khan",
+   "category": "Tomb",
+   "period": "Mughal Period",
+   "construction_date": "1641 to 1645",
+   "location": "Shahdara, beside the Tomb of Jahangir",
+   "introduction": "The tomb of Asif Khan, a powerful Mughal noble and brother of Empress Nur Jahan.",
+   "background": "Commissioned by Shah Jahan after Asif Khan died in 1641. Its marble and stone facing were stripped in the Sikh period.",
+   "architecture": "An octagonal brick tomb with a bulbous double dome, set in a Persian-style garden.",
+   "significance": "Forms part of the Shahdara group of Mughal monuments.",
+   "facts": "Each side of the octagon is about 11.7 metres.\nTraces of blue tile work survive.",
+   "notes": "",
+   "sources": [
+    [
+     "w_asif",
+     "Built 1641-1645; octagonal plan; later stripping of marble."
+    ]
+   ]
+  },
+  {
+   "name": "Chauburji",
+   "category": "Gateway",
+   "period": "Mughal Period",
+   "construction_date": "1646",
+   "location": "Multan Road",
+   "introduction": "A four-towered gateway that once led into a large Mughal garden.",
+   "background": "Completed in 1646 under Shah Jahan. The garden largely disappeared through later flooding. An earthquake brought down one minaret, and it was restored in the 1960s.",
+   "architecture": "Four minarets that widen towards the top, arched recesses and remains of blue and green tile work.",
+   "significance": "A surviving reminder of Lahore's lost Mughal gardens; the Orange Line now passes nearby.",
+   "facts": "Its name refers to its four towers.\nIn 2016 the Lahore High Court restricted metro construction near heritage sites.",
+   "notes": "Disputes: the patron is often named as Princess Zeb-un-Nisa, but she was a child then, so some suggest Jahanara. The earthquake is dated 1843 by Dawn and 1846 by Wikipedia.",
+   "sources": [
+    [
+     "dawn_chau",
+     "Dated 1646; 1843 earthquake; restored about 1960."
+    ],
+    [
+     "w_chau",
+     "Patron debate; 1846 earthquake; late-1960s restoration."
+    ]
+   ]
+  },
+  {
+   "name": "Minar-e-Pakistan",
+   "category": "National Monument",
+   "period": "Modern Lahore",
+   "construction_date": "1960 to 1968",
+   "location": "Iqbal Park, beside the Walled City",
+   "introduction": "A national tower marking where the Lahore Resolution was passed in March 1940.",
+   "background": "The foundation stone was laid on 23 March 1960 and the tower was completed in 1968. Nasreddin Murat-Khan designed it.",
+   "architecture": "A tower about 70 metres high rising from a flower-like base on a star-shaped platform, built mainly of reinforced concrete with stone and marble.",
+   "significance": "A national symbol of the movement for Pakistan.",
+   "facts": "It was partly funded by an extra tax on cinema and horse-race tickets.\nThe base suggests opening petals.",
+   "notes": "",
+   "sources": [
+    [
+     "w_minar",
+     "Design, dates, height and purpose."
+    ]
+   ]
+  }
+ ],
+ "events": [
+  {
+   "period": "Early Lahore",
+   "date_label": "664 or 682 CE",
+   "sort_year": 664,
+   "certainty": "Disputed",
+   "title": "Early recorded siege",
+   "description": "A siege by forces under Muhallab ibn Abi Sufra is recorded with two possible dates. Lahore's earlier origins are uncertain.",
+   "source": "w_time"
+  },
+  {
+   "period": "Early Lahore",
+   "date_label": "1022",
+   "sort_year": 1022,
+   "certainty": "Approximate",
+   "title": "Ghaznavid conquest",
+   "description": "Mahmud of Ghazni removed the local Hindu rulers.",
+   "source": "w_time"
+  },
+  {
+   "period": "Early Lahore",
+   "date_label": "1241",
+   "sort_year": 1241,
+   "certainty": "Documented",
+   "title": "Mongol sack",
+   "description": "Mongol forces sacked the city and destroyed its fort.",
+   "source": "w_time"
+  },
+  {
+   "period": "Mughal Period",
+   "date_label": "1524",
+   "sort_year": 1524,
+   "certainty": "Documented",
+   "title": "Babur takes Lahore",
+   "description": "Babur gained control, opening the Mughal era.",
+   "source": "w_time"
+  },
+  {
+   "period": "Mughal Period",
+   "date_label": "1566",
+   "sort_year": 1566,
+   "certainty": "Documented",
+   "title": "Akbar's fort",
+   "description": "Foundations of the present Lahore Fort were laid.",
+   "source": "w_fort"
+  },
+  {
+   "period": "Mughal Period",
+   "date_label": "1584",
+   "sort_year": 1584,
+   "certainty": "Documented",
+   "title": "A Mughal capital",
+   "description": "Akbar moved the Mughal capital to Lahore.",
+   "source": "w_time"
+  },
+  {
+   "period": "Mughal Period",
+   "date_label": "1634 to 1642",
+   "sort_year": 1634,
+   "certainty": "Documented",
+   "title": "Shah Jahan's building age",
+   "description": "Wazir Khan Mosque, the Shahi Hammam and Shalimar Gardens were created.",
+   "source": "w_shalimar"
+  },
+  {
+   "period": "Mughal Period",
+   "date_label": "1673/74",
+   "sort_year": 1673,
+   "certainty": "Documented",
+   "title": "Badshahi Mosque opens",
+   "description": "Aurangzeb's great mosque was completed.",
+   "source": "w_badshahi"
+  },
+  {
+   "period": "Mughal Period",
+   "date_label": "1739",
+   "sort_year": 1739,
+   "certainty": "Documented",
+   "title": "Nader Shah",
+   "description": "Persian forces under Nader Shah captured the city.",
+   "source": "w_time"
+  },
+  {
+   "period": "Sikh Period",
+   "date_label": "1765",
+   "sort_year": 1765,
+   "certainty": "Documented",
+   "title": "Bhangi Misl rule",
+   "description": "Sikh leaders of the Bhangi Misl occupied Lahore.",
+   "source": "w_time"
+  },
+  {
+   "period": "Sikh Period",
+   "date_label": "1799",
+   "sort_year": 1799,
+   "certainty": "Documented",
+   "title": "Ranjit Singh's capital",
+   "description": "Ranjit Singh took Lahore and made it his capital.",
+   "source": "w_time"
+  },
+  {
+   "period": "British Colonial Period",
+   "date_label": "1849",
+   "sort_year": 1849,
+   "certainty": "Documented",
+   "title": "British annexation",
+   "description": "The East India Company took over the Punjab.",
+   "source": "w_time"
+  },
+  {
+   "period": "British Colonial Period",
+   "date_label": "1864",
+   "sort_year": 1864,
+   "certainty": "Documented",
+   "title": "Government College",
+   "description": "Government College Lahore was founded.",
+   "source": "w_time"
+  },
+  {
+   "period": "British Colonial Period",
+   "date_label": "1894",
+   "sort_year": 1894,
+   "certainty": "Documented",
+   "title": "Museum on The Mall",
+   "description": "The present Lahore Museum building opened.",
+   "source": "museum"
+  },
+  {
+   "period": "Independence and Partition",
+   "date_label": "23 March 1940",
+   "sort_year": 1940,
+   "certainty": "Documented",
+   "title": "Lahore Resolution",
+   "description": "The All-India Muslim League met in Lahore and adopted the resolution.",
+   "source": "w_minar"
+  },
+  {
+   "period": "Independence and Partition",
+   "date_label": "1947",
+   "sort_year": 1947,
+   "certainty": "Documented",
+   "title": "Independence and Partition",
+   "description": "Lahore became part of Pakistan amid violence and mass migration.",
+   "source": "w_time"
+  },
+  {
+   "period": "Modern Lahore",
+   "date_label": "1955",
+   "sort_year": 1955,
+   "certainty": "Documented",
+   "title": "Capital of West Pakistan",
+   "description": "Lahore became capital of the West Pakistan province.",
+   "source": "w_time"
+  },
+  {
+   "period": "Modern Lahore",
+   "date_label": "1968",
+   "sort_year": 1968,
+   "certainty": "Documented",
+   "title": "Minar-e-Pakistan completed",
+   "description": "The national tower was completed.",
+   "source": "w_minar"
+  },
+  {
+   "period": "Modern Lahore",
+   "date_label": "1974",
+   "sort_year": 1974,
+   "certainty": "Documented",
+   "title": "Islamic Summit",
+   "description": "Lahore hosted the Islamic Summit Conference.",
+   "source": "w_time"
+  },
+  {
+   "period": "Modern Lahore",
+   "date_label": "1981",
+   "sort_year": 1981,
+   "certainty": "Documented",
+   "title": "World Heritage",
+   "description": "The Fort and Shalamar Gardens were inscribed by UNESCO.",
+   "source": "unesco"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Convoys on the road to Lahore",
+   "narrator": "Maqsoodan Begum",
+   "kind": "First-person account (summarised)",
+   "category": "Partition Memory",
+   "period": "Independence and Partition",
+   "location": "Journey to Lahore",
+   "recorded_date": "Interview date not stated",
+   "story": "Summary of a published newspaper account. Aged 91 when reported, she described riots in which Muslim homes were burned. Her father, who owned trucks, loaded the children and belongings and set out. Convoys were attacked and looted on the way, but the family reached Lahore.",
+   "source": "tribune"
+  },
+  {
+   "title": "A new home near Nisbat Road",
+   "narrator": "Raisa Begum",
+   "kind": "First-person account (summarised)",
+   "category": "Partition Memory",
+   "period": "Independence and Partition",
+   "location": "Nisbat Road area",
+   "recorded_date": "Interview date not stated",
+   "story": "Summary of a published newspaper account. Originally from Delhi, she said an uncle went ahead to Lahore, found a house near Nisbat Road and brought the family over. She remembered attacks on convoys, and also people who helped Muslim families reach safety.",
+   "source": "tribune"
+  },
+  {
+   "title": "From the camps to the border villages",
+   "narrator": "Sher Muhammad",
+   "kind": "First-person account (summarised)",
+   "category": "Partition Memory",
+   "period": "Independence and Partition",
+   "location": "Lahore refugee camps",
+   "recorded_date": "Interview date not stated",
+   "story": "Summary of a published newspaper account. About ten or eleven in 1947, he remembered children chanting slogans, then attacks, convoys by train and bullock cart, and cholera. After weeks in Lahore's refugee camps, his elders were allotted land in the border areas.",
+   "source": "tribune"
+  },
+  {
+   "title": "The journey on foot and by cart",
+   "narrator": "Roshan Din",
+   "kind": "First-person account (summarised)",
+   "category": "Partition Memory",
+   "period": "Independence and Partition",
+   "location": "Wagah border",
+   "recorded_date": "Interview date not stated",
+   "story": "Summary of a published newspaper account. His family travelled to Pakistan on foot and by bullock cart. He lost an uncle on the way and his father soon after arriving. He tells young people these memories so they understand the human cost.",
+   "source": "tribune"
+  },
+  {
+   "title": "Leaving Amritsar for Lahore",
+   "narrator": "Khawaja Muhammad Zakariya",
+   "kind": "First-person account (summarised)",
+   "category": "Partition Memory",
+   "period": "Independence and Partition",
+   "location": "Lahore",
+   "recorded_date": "Interviewed for The 1947 Partition Archive; reported 2015",
+   "story": "Summary of a news report. A retired professor of Urdu literature at Punjab University, he recalled his father warning the family to leave their Amritsar neighbourhood before violence reached it. They later travelled to Lahore on crowded trains.",
+   "source": "dawn_part"
+  },
+  {
+   "title": "The midnight announcement on Radio Lahore",
+   "narrator": "Agha Salman Baqir",
+   "kind": "First-person account (summarised)",
+   "category": "Broadcast Memory",
+   "period": "Independence and Partition",
+   "location": "Radio Lahore",
+   "recorded_date": "Interview date not stated",
+   "story": "Family memory, summarised from an archive exhibit. The writer and poet described the role of his father, Agha Mohammad Baqir, in the Radio Lahore midnight broadcast of 14 August 1947 announcing independence.",
+   "source": "cap"
+  }
+ ]
+}

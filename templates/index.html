@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LHR Heritage</title>
+  <link rel="icon" type="image/svg+xml" href="/static/images/logo.svg">
+  <link rel="icon" type="image/png" href="/static/images/logo.png">
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body data-read-only="{{ 1 if config.PUBLIC_READ_ONLY else 0 }}">
+  <div id="splash"><img src="/static/images/logo.svg" alt=""><p>LHR <b>Heritage</b></p></div>
+  <aside class="sidebar">
+    <a class="brand" href="#/home"><img src="/static/images/logo.svg" alt=""><span>LHR <b>Heritage</b></span></a>
+    <form id="quick-search" role="search"><input id="quick-q" type="search" placeholder="Search the archive" aria-label="Search the archive"></form>
+    <nav id="nav"></nav>
+    <p class="tagline">Preserving Lahore’s Past, One Story at a Time.</p>
+    <p class="credit">Project by <b>Hamza Asif</b></p>
+  </aside>
+  <main id="view" tabindex="-1"></main>
+  <dialog id="dialog"></dialog>
+  <div id="toast" role="status"></div>
+  <script src="/static/js/core.js"></script>
+  <script src="/static/js/pages.js"></script>
+  <script src="/static/js/manage.js"></script>
+</body>
+</html>

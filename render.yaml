@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: lhr-heritage
+    runtime: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn --workers 1 --threads 4 --timeout 120 --bind 0.0.0.0:$PORT wsgi:app
+    healthCheckPath: /
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: LHR_PUBLIC_READ_ONLY
+        value: "1"
+      - key: LHR_DATA_DIR
+        value: /var/data
+    disk:
+      name: lhr-heritage-data
+      mountPath: /var/data
+      sizeGB: 1

@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+build/
+dist/
+release/
+*.spec
+database/heritage.db
+database/uploads/
+docs/_print.html
+.env
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
